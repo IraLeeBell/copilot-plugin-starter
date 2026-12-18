@@ -149,7 +149,7 @@ To offer your marketplace automatically in another repository, commit `.github/c
 }
 ```
 
-Copilot CLI and Copilot cloud agent read these settings. Plugins enabled this way are active only in that repository, and contributors can turn a repository default off locally.
+Copilot CLI and Copilot cloud agent read these settings. In Copilot CLI, the plugins install automatically when someone starts a session in that repository after trusting the folder. Plugins enabled this way are active only in that repository, and contributors can turn a repository default off locally.
 
 ### Private marketplaces
 

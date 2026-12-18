@@ -1,0 +1,14 @@
+{
+  "name": "copilot-plugin-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A forkable starter for building and sharing a GitHub Copilot plugin marketplace.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20.11" },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "new-plugin": "node scripts/new-plugin.mjs",
+    "customize": "node scripts/customize.mjs"
+  }
+}

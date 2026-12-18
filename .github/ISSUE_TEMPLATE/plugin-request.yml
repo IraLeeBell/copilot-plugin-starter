@@ -1,0 +1,24 @@
+name: Plugin request
+description: Suggest a new plugin or an improvement to an existing one.
+labels: [plugin-request]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What should Copilot help with?
+      description: Describe the task or workflow and who would use it.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of plugin?
+      options:
+        - Skill (instructions Copilot follows for a task)
+        - Custom agent (a specialist persona)
+        - Both
+        - Not sure
+  - type: textarea
+    id: example
+    attributes:
+      label: Example prompt and expected result

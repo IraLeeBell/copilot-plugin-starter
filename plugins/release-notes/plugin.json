@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "release-notes",
+  "version": "1.0.0",
+  "description": "Skill that turns merged pull requests and commits into clear, audience-friendly release notes.",
+  "author": { "name": "Ira Bell" },
+  "repository": "https://github.com/IraLeeBell/copilot-plugin-starter",
+  "license": "MIT",
+  "keywords": ["release-notes", "changelog", "skill"]
+}

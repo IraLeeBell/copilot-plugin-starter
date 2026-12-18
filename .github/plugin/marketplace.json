@@ -1,0 +1,36 @@
+{
+  "name": "copilot-plugin-starter",
+  "owner": {
+    "name": "Ira Bell"
+  },
+  "metadata": {
+    "description": "Example GitHub Copilot plugins. Fork this repository to build and share your own team marketplace.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "release-notes",
+      "description": "Skill that turns merged pull requests and commits into clear, audience-friendly release notes.",
+      "version": "1.0.0",
+      "source": "./plugins/release-notes",
+      "category": "documentation",
+      "keywords": ["release-notes", "changelog", "skill"]
+    },
+    {
+      "name": "commit-message",
+      "description": "Skill that writes Conventional Commits messages from staged changes.",
+      "version": "1.0.0",
+      "source": "./plugins/commit-message",
+      "category": "productivity",
+      "keywords": ["git", "commits", "skill"]
+    },
+    {
+      "name": "code-reviewer",
+      "description": "Custom agent plus a reusable review-checklist skill for focused, high-signal code reviews.",
+      "version": "1.0.0",
+      "source": "./plugins/code-reviewer",
+      "category": "code-quality",
+      "keywords": ["code-review", "agent", "skill"]
+    }
+  ]
+}

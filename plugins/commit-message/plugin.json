@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "commit-message",
+  "version": "1.0.0",
+  "description": "Skill that writes Conventional Commits messages from staged changes.",
+  "author": { "name": "Ira Bell" },
+  "repository": "https://github.com/IraLeeBell/copilot-plugin-starter",
+  "license": "MIT",
+  "keywords": ["git", "commits", "skill"]
+}

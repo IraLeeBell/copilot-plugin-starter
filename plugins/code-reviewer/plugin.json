@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "code-reviewer",
+  "version": "1.0.0",
+  "description": "Custom agent plus a reusable review-checklist skill for focused, high-signal code reviews.",
+  "author": { "name": "Ira Bell" },
+  "repository": "https://github.com/IraLeeBell/copilot-plugin-starter",
+  "license": "MIT",
+  "keywords": ["code-review", "agent", "skill"]
+}
